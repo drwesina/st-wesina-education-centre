@@ -1,0 +1,5 @@
+# Local tool files, not part of the website
+.superstack/
+.remember/
+.claude/runtime/
+.claude-designlog-hooks.log
